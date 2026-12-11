@@ -13,12 +13,10 @@
    c-mint/c-blue/c-orange/c-rose 里选一个。
    ----------------------------------- */
 const NAV_ITEMS = [
-  { title: "kiro 官网直达", desc: "购卡通道",   url: "http://aceyun.cn/shop/TCJZZCXC",       icon: "✦", cls: "c-purple" },
-  { title: "全项目直达",     desc: "备用购卡",   url: "https://jyy.xslnb.com/shop/kiroLDW",  icon: "◆", cls: "c-cyan"   },
-  { title: "kiro 下载链接",  desc: "夸克网盘",   url: "https://pan.quark.cn/s/f0a0655f63a9",  icon: "✧", cls: "c-mint"   },
-  { title: "kiro抽奖",        desc: "每日抽奖",   url: "https://cj.uabbb.cn/",                icon: "✪", cls: "c-orange" },
-  { title: "闲聊Q群",        desc: "加入群聊",   url: "https://qm.qq.com/q/tYDT4ldGpy",       icon: "✪", cls: "c-blue"   },
-  { title: "参数闲聊群",     desc: "加入群聊",   url: "https://qm.qq.com/q/e4ZwV9vNKw",       icon: "✪", cls: "c-rose"   },
+  { title: "主卡网",  desc: "购卡通道",       url: "https://jyy.xslnb.com/shop/kiroLDW", icon: "✦", cls: "c-purple" },
+  { title: "备用卡网", desc: "备用购卡",       url: "http://aceyun.cn/shop/TCJZZCXC",     icon: "◆", cls: "c-cyan"   },
+  { title: "TG 频道",  desc: "Telegram 频道",  url: "https://t.me/+QmTK8fyfmPc2ZTU9",     icon: "✧", cls: "c-blue"   },
+  { title: "售后 Q 群", desc: "售后支持",      url: "https://qun.qq.com/universal-share/share?ac=1&authKey=XQHq35BlDbItQj0OyuSAXsKPhheoTvSoCDSxVYTZ%2FCivPIViUrUkam1yzSThJvVg&busi_data=eyJncm91cENvZGUiOiIxMTA4MzAxMzk0IiwidG9rZW4iOiJ6NHRSOWFhYldMTFRrbzl4TVdxWGxoU0ppOGl2Y0l0SmMvNnBNc2dkSGdyYlRXbFg1ZGxZaTBDVS92UTc0L3JmIiwidWluIjoiMzc4NTM1OTYyMiJ9&data=ZjLgcqao2xfidd6OzE5m9-XSELo6mPegqlBY0PusrYJps05TS2qosc6ZWdQxoET8Ja3M8cz-LwEA4VNwNPCGCQ&svctype=4&tempid=h5_group_info", icon: "✪", cls: "c-rose" },
 ];
 
 /* ===== 渲染导航按钮 ===== */
